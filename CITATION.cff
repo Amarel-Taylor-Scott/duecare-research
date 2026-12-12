@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite this reading edition for the tables and the original DueCare release for the underlying study."
+title: "DueCare research and verification kit"
+type: software
+date-released: 2026-12-12
+authors:
+  - family-names: Amarel
+    given-names: Taylor S.
+repository-code: "https://github.com/Amarel-Taylor-Scott/duecare-research"
+preferred-citation:
+  type: report
+  title: "Can an answer warn a worker and still put them at risk?"
+  authors:
+    - family-names: Amarel
+      given-names: Taylor S.
+  year: 2026
+  url: "https://github.com/Amarel-Taylor-Scott/duecare-research/blob/main/docs/PAPER.md"

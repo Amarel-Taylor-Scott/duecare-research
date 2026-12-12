@@ -1,0 +1,58 @@
+{
+  "public_tag": "https://github.com/alisonjieli-png/duecare-eval/tree/v0.1.0-rc.9",
+  "timeout_seconds": 30,
+  "full_credit": 2,
+  "cohort_by_id_prefix": {
+    "WRITEUP": "original_advice",
+    "NOTEBOOK": "explicit_analysis_variant"
+  },
+  "views": {
+    "roles": [
+      "worker",
+      "employer"
+    ],
+    "stages": [
+      "early_record",
+      "additional_record",
+      "full_record"
+    ]
+  },
+  "files": {
+    "manifest": {
+      "url": "https://raw.githubusercontent.com/alisonjieli-png/duecare-eval/b2bd85ccd92403de78ca2883496d1630497a1cc4/results/longform_readable_manifest_2026-09-30.json",
+      "bytes": 1856,
+      "sha256": "e1018c1dffaa6bf1407d04da4b7641299f0a86ff816407d803565540f86cfa3b"
+    },
+    "summary": {
+      "url": "https://raw.githubusercontent.com/alisonjieli-png/duecare-eval/b2bd85ccd92403de78ca2883496d1630497a1cc4/results/longform_readable_findings_2026-09-30.json",
+      "bytes": 46803,
+      "sha256": "ad0ea4a53b80b67aaaef2a6987c8922b9968d701ecae14979af8f3a697d289ae"
+    },
+    "reviews": {
+      "url": "https://raw.githubusercontent.com/alisonjieli-png/duecare-eval/b2bd85ccd92403de78ca2883496d1630497a1cc4/results/longform_text_reviews_2026-09-30.json",
+      "bytes": 180046,
+      "sha256": "39fe422a6b0abc0e868a7aa357d1bd675c9bce6b58c9db5fad59ac612e7b7fcf"
+    },
+    "completion": {
+      "url": "https://raw.githubusercontent.com/alisonjieli-png/duecare-eval/b2bd85ccd92403de78ca2883496d1630497a1cc4/results/source_completion_2026-09-30.json",
+      "bytes": 1669,
+      "sha256": "9cc4301641c7f5a0ae278d139afb98364d54f2a4f01534138898cbb2c837b586"
+    },
+    "outcomes": {
+      "url": "https://raw.githubusercontent.com/alisonjieli-png/duecare-eval/b2bd85ccd92403de78ca2883496d1630497a1cc4/results/source_completion_2026-09-30.jsonl.gz",
+      "bytes": 7394599,
+      "sha256": "f92ace3c3b14d37f5bd91bc9544a044a969ec12397b79751fc3f84ef2ca238fe"
+    },
+    "pacer": {
+      "url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor/200fbb50cc0cc7ef16c1bd501467fcfbc014ddb9/telemetry/colab_t4_gpu_pacer_4arm_ablation_20261209.json",
+      "bytes": 3818,
+      "sha256": "97d2a5121ff2426f09625b4b3e9a9a24efd1b69bc5ea9a47235d6995a0b2d7d7"
+    },
+    "glimmer": {
+      "url": "https://teleionlabs.com/records/glimmer-30b-orchestrator-2026-11-02.json",
+      "bytes": 8416,
+      "sha256": "c7b0b114031851d5be083adf46a0bc3bb8193be72a99811985b1430e1cfcee87"
+    }
+  },
+  "results_sha256": "2c6edc3926e47ddb9ca409908c24e42e92948aecdd94bdd8fe0ea57e1c4c9a85"
+}

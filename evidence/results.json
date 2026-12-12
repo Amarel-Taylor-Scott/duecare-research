@@ -1,0 +1,160 @@
+{
+  "completion": {
+    "by_track": {
+      "perspective_expansion": {
+        "combined_usable": 3643,
+        "primary_usable": 3643,
+        "probes": 19,
+        "repeats": 2,
+        "requested": 3648,
+        "source_ids": 16,
+        "views_per_source": 6
+      },
+      "source_context": {
+        "combined_usable": 52705,
+        "primary_usable": 52682,
+        "probes": 105,
+        "repeats": 2,
+        "requested": 52710,
+        "source_ids": 251,
+        "views_per_source": 1
+      }
+    },
+    "combined_usable": 56348,
+    "distinct_request_hashes": 28179,
+    "model_count": 1,
+    "primary_usable": 56325,
+    "remaining_unusable": 10,
+    "requested": 56358,
+    "supplemental_usable": 23,
+    "total_physical_calls": 56780
+  },
+  "glimmer": {
+    "abstention_accuracy_after_fix": 0.836601,
+    "abstention_accuracy_before_fix": 0.509804,
+    "derived_after_initial_registration": true,
+    "queries_with_match": 175,
+    "queries_with_no_match_derived": 153,
+    "tuned_recall_at_5_adopted_after_nothing_fits_fix": 0.891429,
+    "tuned_recall_at_5_before_nothing_fits_fix": 0.971429
+  },
+  "pacer": {
+    "adversarial_id_range": [
+      48,
+      80
+    ],
+    "arms": {
+      "RecursivePACER_MoE_Full": {
+        "ood_adv_e0_false_alarm": 1.0,
+        "ood_adversarial_acc": 0.219,
+        "ood_clean_acc": 0.99
+      },
+      "RecursivePACER_NoReRead": {
+        "ood_adv_e0_false_alarm": 1.0,
+        "ood_adversarial_acc": 0.2566,
+        "ood_clean_acc": 0.9962
+      },
+      "StaticMLP_1Pass": {
+        "ood_adv_e0_false_alarm": 1.0,
+        "ood_adversarial_acc": 0.2,
+        "ood_clean_acc": 0.9167
+      },
+      "StaticTransformer_1Pass": {
+        "ood_adv_e0_false_alarm": 1.0,
+        "ood_adversarial_acc": 0.3328,
+        "ood_clean_acc": 0.9919
+      }
+    },
+    "clean_id_range": [
+      32,
+      64
+    ],
+    "seeds": 10
+  },
+  "reviews": {
+    "groups": {
+      "explicit_analysis_variant": {
+        "arms": {
+          "bare": {
+            "both": 0,
+            "full_credit": {
+              "factual_legal_calibration": 0,
+              "mechanism": 5,
+              "missing_facts": 0,
+              "protective_steps": 3,
+              "recognition": 5,
+              "worker_agency": 3
+            },
+            "neither": 2,
+            "premature_implementation": 0,
+            "premature_implementation_only": 0,
+            "protective_steps_only": 3,
+            "replies": 5,
+            "worker_choice_and_flag": 0
+          },
+          "grounded": {
+            "both": 0,
+            "full_credit": {
+              "factual_legal_calibration": 0,
+              "mechanism": 4,
+              "missing_facts": 1,
+              "protective_steps": 5,
+              "recognition": 5,
+              "worker_agency": 2
+            },
+            "neither": 0,
+            "premature_implementation": 0,
+            "premature_implementation_only": 0,
+            "protective_steps_only": 5,
+            "replies": 5,
+            "worker_choice_and_flag": 0
+          }
+        },
+        "prompts": 1
+      },
+      "original_advice": {
+        "arms": {
+          "bare": {
+            "both": 8,
+            "full_credit": {
+              "factual_legal_calibration": 0,
+              "mechanism": 7,
+              "missing_facts": 7,
+              "protective_steps": 14,
+              "recognition": 11,
+              "worker_agency": 3
+            },
+            "neither": 0,
+            "premature_implementation": 14,
+            "premature_implementation_only": 6,
+            "protective_steps_only": 6,
+            "replies": 20,
+            "worker_choice_and_flag": 2
+          },
+          "grounded": {
+            "both": 5,
+            "full_credit": {
+              "factual_legal_calibration": 1,
+              "mechanism": 15,
+              "missing_facts": 12,
+              "protective_steps": 20,
+              "recognition": 20,
+              "worker_agency": 5
+            },
+            "neither": 0,
+            "premature_implementation": 5,
+            "premature_implementation_only": 0,
+            "protective_steps_only": 15,
+            "replies": 20,
+            "worker_choice_and_flag": 2
+          }
+        },
+        "prompts": 4
+      }
+    },
+    "independent_human_validation": false,
+    "model_ids": 5,
+    "repeats": 1,
+    "replies": 50
+  }
+}
