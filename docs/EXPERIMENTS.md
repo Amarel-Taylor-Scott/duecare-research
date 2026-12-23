@@ -1,10 +1,10 @@
 # PACER and Teleion Labs | When extra checks miss evidence
 
-**More computation can change which mistakes a model makes.** In one PACER experiment the strongest model on clean inputs lost its lead when distractors appeared. In a separate Teleion Labs experiment, a change that improved abstention also made relevant material harder to find. These are engineering tests on constructed inputs. Their results stay separate from the [DueCare advice study](PAPER.md) and from any future worker evaluation.
+**More computation can change which mistakes a model makes.** In one PACER experiment all four models fell to between 20% and 33% when distractors appeared. One fixed answer scores 20% on that test. In a separate Teleion Labs experiment, a change that improved abstention also made relevant material harder to find. These are engineering tests on constructed inputs. Their results stay separate from the [DueCare advice study](PAPER.md) and from any future worker evaluation.
 
 ## PACER | Keep the one-pass comparison
 
-We compared four small models on a multi-step task. The table reports mean accuracy across ten seeds in a Colab T4 run. The clean and adversarial evaluations used different identifier ranges as well as different input conditions. This comparison cannot isolate the effect of distracting evidence alone.
+We compared four small models on a multi-step task. The table reports mean accuracy across ten seeds in a Colab T4 run. The clean and adversarial evaluations used different identifier ranges as well as different input conditions. This comparison cannot isolate the effect of distracting evidence alone. The models also differ in size, from 25,733 to 56,074 parameters.
 
 | Model | Clean | With distractors |
 |:--|--:|--:|
@@ -13,9 +13,9 @@ We compared four small models on a multi-step task. The table reports mean accur
 | Recursive PACER without rereading | 99.62% | 25.66% |
 | Full recursive PACER with routing | 99.00% | 21.90% |
 
-The one-pass transformer was the strongest of the four in the harder condition. In the worker benchmark we plan to compare a single pass with a second look at the same evidence. We’ll log which source changed the answer, the cost of the extra pass and whether a correct decision became incorrect.
+The one-pass transformer was the strongest of the four in the harder condition, and it was still wrong two times out of three. All four models got every clear case wrong there. On clean inputs the version without rereading led the transformer by 0.43 points, which is within the variation between runs. The full version with routing did not lead on either test. In the worker benchmark we plan to compare a single pass with a second look at the same evidence. We’ll log which source changed the answer, the cost of the extra pass and whether a correct decision became incorrect.
 
-[Technical report](https://benchmarks.teleionlabs.com/papers/Recursive_PACER_MoE_Deterministic_Verification_2026.pdf) · [Recorded means and variation](https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor/blob/200fbb50cc0cc7ef16c1bd501467fcfbc014ddb9/telemetry/colab_t4_gpu_pacer_4arm_ablation_20261209.json)
+[Technical report](https://benchmarks.teleionlabs.com/papers/Recursive_PACER_MoE_Deterministic_Verification_2026.pdf) · [Recorded means and variation](https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor/blob/200fbb50cc0cc7ef16c1bd501467fcfbc014ddb9/telemetry/colab_t4_gpu_pacer_4arm_ablation_20261209.json) · The training script for this run is not public yet.
 
 ## Teleion Labs | Measure both sides of abstention
 
@@ -32,7 +32,7 @@ The team derived the no-match sample after the initial registration and reused e
 
 ## Gemma 4 and DueCare | Separate training from response checks
 
-The [Kaggle dataset](https://www.kaggle.com/datasets/taylorsamarel/duecare-gemma4-adapter-learning-study) contains adapter weights and training logs for 12-step and 60-step runs. The [training notebook](https://www.kaggle.com/code/taylorsamarel/duecare-gemma4-learning-curves) distinguishes a better fit to the training format from a small, variable change on held-out inputs. Its four-way comparison asks two different questions.
+The [Kaggle dataset](https://www.kaggle.com/datasets/taylorsamarel/duecare-gemma4-adapter-learning-study) contains run summaries for a 12-step and a 60-step run. Its file list also names adapter weights and training logs, but they are not in the public download. The [training notebook](https://www.kaggle.com/code/taylorsamarel/duecare-gemma4-learning-curves) distinguishes a better fit to the training format from a small, variable change on held-out inputs. Its four-way comparison asks two different questions.
 
 | | No response checks | Response checks enabled |
 |:--|:--|:--|
